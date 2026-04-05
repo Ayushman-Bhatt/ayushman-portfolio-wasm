@@ -1,7 +1,7 @@
 # ayushman-portfolio-wasm
 
-This is a recreational portfolio project built with raylib and WebAssembly.
-It presents my work in a game-like interactive format.
+Just trying a DOOM-style interactive portfolio website using raylib.
+Built in C and compiled to WebAssembly so it can run in the browser.
 
 ## Playable Link
 
